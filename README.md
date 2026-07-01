@@ -1,4 +1,4 @@
-# 🌐 Personal Portfolio
+# Personal Portfolio
 
 A modern and responsive personal portfolio website built with **React.js** and **Tailwind CSS**. This portfolio showcases my skills, projects, education, and contact information in a clean and user-friendly interface.
 
