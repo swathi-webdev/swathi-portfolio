@@ -72,7 +72,8 @@ export default function Layout() {
             ))}
             {/* Resume download — opens the PDF in /public */}
             <a
-              href="./public/Swathi_Suresh_Frontend_Developer_Resume_.pdf"
+              // href="./public/Swathi_Suresh_Frontend_Developer_Resume_.pdf"
+              href="https://drive.google.com/file/d/13OvyRmPv_gQMzpGvRPATRBvlYLY1e_ml/view?usp=sharing"
               download
               className="btn-pop inline-flex items-center gap-2 rounded-full bg-brown text-beige px-4 py-2 text-sm font-medium"
             >
@@ -108,8 +109,8 @@ export default function Layout() {
                 </NavLink>
               ))}
               <a
-                href="./public/Swathi_Suresh_Frontend_Developer_Resume_.pdf"
-                download
+                href="/public/Swathi_Suresh_Frontend_Developer_Resume_.pdf"
+                download="Swathi_Suresh_Resume.pdf"
                 className="mt-2 inline-flex items-center gap-2 rounded-full bg-brown text-beige px-4 py-2 text-sm w-fit"
               >
                 <Download size={16} /> Resume
@@ -143,8 +144,9 @@ export default function Layout() {
               <LinkedInIcon size={20} />
             </a>
             <a
-              href="./public/Swathi_Suresh_Frontend_Developer_Resume_.pdf"
-              download
+              // href="./public/Swathi_Suresh_Frontend_Developer_Resume_.pdf"
+              href="https://drive.google.com/file/d/13OvyRmPv_gQMzpGvRPATRBvlYLY1e_ml/view?usp=sharing"
+              download="Swathi_Suresh_Resume.pdf"
               className="inline-flex items-center gap-2 rounded-full border border-brown px-3 py-1.5 text-xs hover:bg-brown hover:text-beige transition"
             >
               <Download size={14} /> Resume

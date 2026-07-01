@@ -1,12 +1,15 @@
-
-
 // Home.jsx — hero with typewriter role animation + circular profile image.
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, Sparkles } from "lucide-react";
 
 // Roles cycled through the typewriter animation
-const ROLES = ["Frontend Developer", "Web Developer", "React Developer", "UI Developer"];
+const ROLES = [
+  "Frontend Developer",
+  "Web Developer",
+  "React Developer",
+  "UI Developer",
+];
 
 // Tech badges shown below the hero
 const STACK = ["React", "JavaScript", "Tailwind", "Bootstrap", "Github", "Git"];
@@ -40,7 +43,6 @@ export default function Home() {
           - Mobile: image stacks BELOW text (flex-col)
           - Desktop (lg+): image sits to the RIGHT of text (lg:flex-row) */}
       <div className="flex flex-col-reverse lg:flex-row items-center gap-10 lg:gap-16">
-
         {/* ===== LEFT: Text content ===== */}
         <div className="flex-1 w-full">
           {/* Availability badge */}
@@ -51,22 +53,34 @@ export default function Home() {
 
           {/* Main heading */}
           <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold leading-[1.05] animate-fade-in-up">
-            Hi, I'm <span className="text-shimmer animate-shimmer">Swathi</span>.
+            Hi, I'm <span className="text-shimmer animate-shimmer">Swathi</span>
+            .
           </h1>
 
           {/* Typewriter role */}
-          <h2 className="mt-3 text-2xl sm:text-4xl font-semibold animate-fade-in-up" style={{ animationDelay: "150ms" }}>
+          <h2
+            className="mt-3 text-2xl sm:text-4xl font-semibold animate-fade-in-up"
+            style={{ animationDelay: "150ms" }}
+          >
             I'm a <span className="text-shimmer animate-shimmer">{text}</span>
             <span className="inline-block w-[2px] h-[1em] align-middle ml-1 bg-brown animate-blink" />
           </h2>
 
           {/* Subtext */}
-          <p className="mt-6 max-w-2xl text-base sm:text-lg text-brown/80 animate-fade-in-up" style={{ animationDelay: "250ms" }}>
-          I build responsive and user-friendly web applications using React JS, JavaScript, HTML, CSS, and Tailwind CSS. Passionate about clean UI, modern design, and creating smooth user experiences.
+          <p
+            className="mt-6 max-w-2xl text-base sm:text-lg text-brown/80 animate-fade-in-up"
+            style={{ animationDelay: "250ms" }}
+          >
+            I build responsive and user-friendly web applications using React
+            JS, JavaScript, HTML, CSS, and Tailwind CSS. Passionate about clean
+            UI, modern design, and creating smooth user experiences.
           </p>
 
           {/* CTA buttons */}
-          <div className="mt-8 flex flex-wrap gap-3 animate-fade-in-up" style={{ animationDelay: "350ms" }}>
+          <div
+            className="mt-8 flex flex-wrap gap-3 animate-fade-in-up"
+            style={{ animationDelay: "350ms" }}
+          >
             <Link
               to="/projects"
               className="btn-pop inline-flex items-center gap-2 rounded-full bg-brown text-beige px-5 py-3 text-sm font-medium"
@@ -104,18 +118,20 @@ export default function Home() {
             object-cover = no distortion
             border + shadow = themed frame
             animate-float-slow = subtle floating motion */}
-        <div className="flex-shrink-0 animate-fade-in-up" style={{ animationDelay: "200ms" }}>
+        <div
+          className="flex-shrink-0 animate-fade-in-up"
+          style={{ animationDelay: "200ms" }}
+        >
           <div className="relative">
             {/* Decorative blurred glow behind image */}
             <div className="absolute inset-0 rounded-full bg-brown/30 blur-2xl scale-110" />
             <img
-              src="/profile.png"   /* <-- Put your photo at: public/profile.jpg */
+              src="/profile.png" /* <-- Put your photo at: public/profile.jpg */
               alt="Alex — Frontend Developer"
               className="relative w-56 h-56 sm:w-72 sm:h-72 lg:w-80 lg:h-80 rounded-full object-cover border-4 border-brown shadow-xl animate-float-slow"
             />
           </div>
         </div>
-
       </div>
     </section>
   );
