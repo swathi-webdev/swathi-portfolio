@@ -1,44 +1,46 @@
-<!-- # React + Vite
+# 🌐 Personal Portfolio
 
+A modern and responsive personal portfolio website built with **React.js** and **Tailwind CSS**. This portfolio showcases my skills, projects, education, and contact information in a clean and user-friendly interface.
 
+## 🚀 Features
 
-## Expanding the ESLint configuration
+* Responsive design for all devices
+* Modern UI with Tailwind CSS
+* Smooth navigation
+* About Me section
+* Skills section
+* Projects showcase
+* Contact section
+* Fast performance with React and Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project. -->
+## 🛠️ Tech Stack
 
+* React.js
+* Tailwind CSS
+* Vite
+* JavaScript (ES6+)
+* HTML5
+* CSS3
 
-# Portfolio (React JSX + Tailwind only)
+## 📂 Project Structure
 
-Plain React (no TypeScript) + Tailwind CSS portfolio.
-Pages: Home, About, Projects, Contact (form).
-Colors: Soft Beige `#D8C4BD` and Dusty Brown `#6D5C59`.
-Includes typewriter role animation, fade/float/shimmer animations,
-responsive layout, and footer with GitHub / LeetCode / LinkedIn + Resume.
-
-## Quick start (Vite)
-
-```bash
-npm create vite@latest my-portfolio -- --template react
-cd my-portfolio
-npm i react-router-dom lucide-react
-npm i -D tailwindcss postcss autoprefixer
-npx tailwindcss init -p
+```text
+src/
+├── assets/
+├── components/
+├── pages/
+├── App.jsx
+├── main.jsx
+└── index.css
 ```
 
-Then:
-1. Replace `tailwind.config.js`, `src/index.css`, `src/main.jsx`, `src/App.jsx`
-   with the files in this folder.
-2. Copy `src/components/*` and `src/pages/*` into your project.
-3. Place your `resume.pdf` inside `public/`.
-4. `npm run dev`.
+```
 
-## Files
-- tailwind.config.js
-- src/index.css
-- src/main.jsx
-- src/App.jsx
-- src/components/Layout.jsx
-- src/pages/Home.jsx
-- src/pages/About.jsx
-- src/pages/Projects.jsx
-- src/pages/Contact.jsx
+## 📸 Portfolio Sections
+
+* Home
+* About
+* Skills
+* Projects
+* Contact
+
