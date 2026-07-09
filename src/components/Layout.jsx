@@ -73,7 +73,7 @@ export default function Layout() {
             {/* Resume download — opens the PDF in /public */}
             <a
               // href="./public/Swathi_Suresh_Frontend_Developer_Resume_.pdf"
-              href="https://drive.google.com/file/d/13OvyRmPv_gQMzpGvRPATRBvlYLY1e_ml/view?usp=sharing"
+              href="https://drive.google.com/file/d/1BrYHjoAXSrZmRVVqRxaXPJbMTVJEz0Q7/view?usp=sharing"
               download
               className="btn-pop inline-flex items-center gap-2 rounded-full bg-brown text-beige px-4 py-2 text-sm font-medium"
             >
@@ -145,7 +145,7 @@ export default function Layout() {
             </a>
             <a
               // href="./public/Swathi_Suresh_Frontend_Developer_Resume_.pdf"
-              href="https://drive.google.com/file/d/13OvyRmPv_gQMzpGvRPATRBvlYLY1e_ml/view?usp=sharing"
+              href="https://drive.google.com/file/d/1BrYHjoAXSrZmRVVqRxaXPJbMTVJEz0Q7/view?usp=sharing"
               download="Swathi_Suresh_Resume.pdf"
               className="inline-flex items-center gap-2 rounded-full border border-brown px-3 py-1.5 text-xs hover:bg-brown hover:text-beige transition"
             >
