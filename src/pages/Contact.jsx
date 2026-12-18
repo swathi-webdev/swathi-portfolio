@@ -34,8 +34,8 @@ const handleSubmit = async (e) => {
       <h1 className="text-4xl sm:text-5xl font-bold animate-fade-in-up">
         <span className="text-shimmer animate-shimmer">Contact</span>
       </h1>
-      <p className="mt-4 text-brown/80 animate-fade-in-up" style={{ animationDelay: "120ms" }}>
-        Have a project in mind or just want to say hi? Send a message.
+      <p className="mt-4 text-black animate-fade-in-up" style={{ animationDelay: "120ms" }}>
+        Open to Full Stack, React Native, and Python Developer roles. Feel free to reach out or send a message!
       </p>
 
       {/* Success state */}
@@ -44,7 +44,7 @@ const handleSubmit = async (e) => {
           <CheckCircle2 className="text-brown mt-0.5" />
           <div>
             <p className="font-semibold">Message sent!</p>
-            <p className="text-sm text-brown/80">I'll get back to you shortly.</p>
+            <p className="text-sm text-black">I'll get back to you shortly.</p>
           </div>
         </div>
       ) : (
@@ -87,7 +87,7 @@ const handleSubmit = async (e) => {
             </button>
             <a
               href="mailto:swathisuresh076@gmail.com"
-              className="inline-flex items-center gap-2 text-sm text-brown/80 hover:text-brown"
+              className="inline-flex items-center gap-2 text-sm text-black hover:text-brown"
             >
               <Mail size={16} /> swathisuresh076@gmail.com
             </a>

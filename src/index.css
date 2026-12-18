@@ -1,13 +1,14 @@
 /* Tailwind base layers */
 @import "tailwindcss";
+@config "../tailwind.config.js";
 
 /* Smooth in-page anchor scrolling */
 html { scroll-behavior: smooth; }
 
-/* Default body look — beige background, brown text */
+/* Default body look — beige background, black text */
 body {
   background-color: #D8C4BD;
-  color: #6D5C59;
+  color: #000000;
   font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
@@ -16,6 +17,7 @@ body {
 h1, h2, h3, h4 {
   font-family: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
   letter-spacing: -0.02em;
+  font-weight: 700;
 }
 
 /* ---------- Reusable utility classes ---------- */
@@ -29,7 +31,7 @@ h1, h2, h3, h4 {
 
 /* Shiny gradient text — pairs with the `shimmer` keyframe */
 .text-shimmer {
-  background: linear-gradient(90deg, #6D5C59 0%, #b59a8f 50%, #6D5C59 100%);
+  background: linear-gradient(90deg, #000000 0%, #6D5C59 50%, #000000 100%);
   background-size: 200% auto;
   -webkit-background-clip: text;
   background-clip: text;

@@ -5,14 +5,27 @@ import { ArrowRight, Sparkles } from "lucide-react";
 
 // Roles cycled through the typewriter animation
 const ROLES = [
+  "Full Stack Developer",
+  "MERN Stack Developer",
   "Frontend Developer",
-  "Web Developer",
-  "React Developer",
-  "UI Developer",
+  "Website Developer",
+  "React Native Developer",
+  "Python Developer",
 ];
 
 // Tech badges shown below the hero
-const STACK = ["React", "JavaScript", "Tailwind", "Bootstrap", "Github", "Git"];
+const STACK = [
+  "React.js",
+  "React Native",
+  "TypeScript",
+  "Python",
+  "Node.js",
+  "FastAPI",
+  "MongoDB",
+  "Firebase",
+  "Tailwind CSS",
+  "Git & GitHub",
+];
 
 export default function Home() {
   const [roleIdx, setRoleIdx] = useState(0);
@@ -48,7 +61,7 @@ export default function Home() {
           {/* Availability badge */}
           <div className="inline-flex items-center gap-2 rounded-full glass px-3 py-1 text-xs mb-6 animate-fade-in-up">
             <Sparkles size={14} className="text-brown animate-float-slow" />
-            Available for frontend & web developer roles
+            Available for Full Stack Developer Role
           </div>
 
           {/* Main heading */}
@@ -68,12 +81,13 @@ export default function Home() {
 
           {/* Subtext */}
           <p
-            className="mt-6 max-w-2xl text-base sm:text-lg text-brown/80 animate-fade-in-up"
+            className="mt-6 max-w-2xl text-base sm:text-lg text-black animate-fade-in-up"
             style={{ animationDelay: "250ms" }}
           >
-            I build responsive and user-friendly web applications using React
-            JS, JavaScript, HTML, CSS, and Tailwind CSS. Passionate about clean
-            UI, modern design, and creating smooth user experiences.
+            I build full-stack web and cross-platform mobile applications using
+            React.js, React Native, TypeScript, Python, Node.js, FastAPI,
+            MongoDB, and Firebase. Passionate about scalable backends, clean UI,
+            and smooth user experiences.
           </p>
 
           {/* CTA buttons */}
@@ -89,7 +103,7 @@ export default function Home() {
             </Link>
             <Link
               to="/contact"
-              className="btn-pop inline-flex items-center gap-2 rounded-full border border-brown text-brown px-5 py-3 text-sm font-medium hover:bg-brown hover:text-beige transition"
+              className="btn-pop inline-flex items-center gap-2 rounded-full border border-brown text-black px-5 py-3 text-sm font-medium hover:bg-brown hover:text-beige transition"
             >
               Get in touch
             </Link>
@@ -127,7 +141,7 @@ export default function Home() {
             <div className="absolute inset-0 rounded-full bg-brown/30 blur-2xl scale-110" />
             <img
               src="/profile.png" /* <-- Put your photo at: public/profile.jpg */
-              alt="Alex — Frontend Developer"
+              alt="Swathi — Full Stack & React Native Developer"
               className="relative w-56 h-56 sm:w-72 sm:h-72 lg:w-80 lg:h-80 rounded-full object-cover border-4 border-brown shadow-xl animate-float-slow"
             />
           </div>

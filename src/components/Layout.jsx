@@ -52,7 +52,7 @@ export default function Layout() {
         <div className="mx-auto max-w-6xl px-5 sm:px-8 h-16 flex items-center justify-between">
           {/* Logo / brand */}
           <Link to="/" className="font-display text-lg font-bold tracking-tight">
-            Swathi<span className="text-brown/60">.dev</span>
+            Swathi<span className="text-black/70">.dev</span>
           </Link>
 
           {/* Desktop navigation — hidden on small screens */}
@@ -70,11 +70,12 @@ export default function Layout() {
                 {n.label}
               </NavLink>
             ))}
-            {/* Resume download — opens the PDF in /public */}
+            {/* Resume download — opens the resume PDF */}
             <a
-              // href="./public/Swathi_Suresh_Frontend_Developer_Resume_.pdf"
-              href="https://drive.google.com/file/d/1BrYHjoAXSrZmRVVqRxaXPJbMTVJEz0Q7/view?usp=sharing"
-              download
+              href="https://drive.google.com/file/d/1HcBNEMwAP_yMn0iR7oRH-SlZqYyVKNy2/view?usp=sharing"
+              target="_blank"
+              rel="noreferrer"
+              download="Swathi_Suresh_Resume.pdf"
               className="btn-pop inline-flex items-center gap-2 rounded-full bg-brown text-beige px-4 py-2 text-sm font-medium"
             >
               <Download size={16} /> Resume
@@ -109,7 +110,9 @@ export default function Layout() {
                 </NavLink>
               ))}
               <a
-                href="/public/Swathi_Suresh_Frontend_Developer_Resume_.pdf"
+                href="https://drive.google.com/file/d/1HcBNEMwAP_yMn0iR7oRH-SlZqYyVKNy2/view?usp=sharing"
+                target="_blank"
+                rel="noreferrer"
                 download="Swathi_Suresh_Resume.pdf"
                 className="mt-2 inline-flex items-center gap-2 rounded-full bg-brown text-beige px-4 py-2 text-sm w-fit"
               >
@@ -123,15 +126,15 @@ export default function Layout() {
       {/* ---------- Page content ----------
           Outlet = the matched child route (Home / About / Projects / Contact).
           `key` on a wrapper would let you re-trigger animations per route. */}
-      <main className="flex-1">
+      <main className="flex-1 overflow-x-hidden">
         <Outlet />
       </main>
 
       {/* ---------- Footer with social links + resume ---------- */}
       <footer className="border-t border-brown/20 mt-10">
         <div className="mx-auto max-w-6xl px-5 sm:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-sm text-brown/70">
-            © {new Date().getFullYear()} Swathi — Frontend & Web Developer
+          <p className="text-sm text-black">
+            © {new Date().getFullYear()} Swathi — Full Stack, React Native & Python Developer
           </p>
           <div className="flex items-center gap-5">
             <a href="https://github.com/swathi-webdev" target="_blank" rel="noreferrer" aria-label="GitHub" className="hover:text-brown/60">
@@ -144,8 +147,9 @@ export default function Layout() {
               <LinkedInIcon size={20} />
             </a>
             <a
-              // href="./public/Swathi_Suresh_Frontend_Developer_Resume_.pdf"
-              href="https://drive.google.com/file/d/1BrYHjoAXSrZmRVVqRxaXPJbMTVJEz0Q7/view?usp=sharing"
+              href="https://drive.google.com/file/d/1HcBNEMwAP_yMn0iR7oRH-SlZqYyVKNy2/view?usp=sharing"
+              target="_blank"
+              rel="noreferrer"
               download="Swathi_Suresh_Resume.pdf"
               className="inline-flex items-center gap-2 rounded-full border border-brown px-3 py-1.5 text-xs hover:bg-brown hover:text-beige transition"
             >
