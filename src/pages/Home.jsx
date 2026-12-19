@@ -9,8 +9,6 @@ const ROLES = [
   "MERN Stack Developer",
   "Frontend Developer",
   "Website Developer",
-  "React Native Developer",
-  "Python Developer",
 ];
 
 // Tech badges shown below the hero
