@@ -59,8 +59,6 @@ const SKILLS = [
       "Vercel",
       "Cloudinary",
       "n8n",
-      "Google Sheets API",
-      "Meta Graph API",
     ],
   },
 ];
